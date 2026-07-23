@@ -1,0 +1,29 @@
+Photo credits — doctor-kardia (Ιατρείο Καρδιάς)
+=================================================
+
+stethoscope-notebook.jpg
+  Photographer: Tima Miroshnichenko
+  Source: https://www.pexels.com/photo/stethoscope-and-notebook-on-desk-5407246/
+  License: Pexels License (free for commercial use)
+  Note: displayed cropped (object-position: left) to frame the stethoscope/
+  notebook/glasses and exclude a second stethoscope and medication blister
+  packs visible on the right side of the original frame.
+
+care-consultation.jpg (REPLACED 2026-07-23)
+  Photographer: cottonbro studio
+  Source: https://www.pexels.com/photo/a-doctor-talking-the-patient-7579831/
+  License: Pexels License (free for commercial use)
+  Note: replaced a prior version of this file (MART PRODUCTION, credited
+  above) which showed a readable "NOVAMED" clinic letterhead on the
+  clipboard — a real, specific third-party medical-clinic brand, inapt for
+  this fictional cardiology practice's own site. Same landscape ratio
+  (1600x1067), no crop needed.
+
+notes-wood.jpg
+  Photographer: Tima Miroshnichenko
+  Source: https://www.pexels.com/photo/a-doctor-writing-on-a-notebook-5407208/
+  License: Pexels License (free for commercial use)
+  Note: displayed cropped (object-position) to frame hands/notebook and
+  exclude the medication blister packs visible on the right edge of the
+  original frame.
+doctor-consultation.jpg · https://unsplash.com/photos/doctor-consults-with-patient-in-modern-office-7-l5EL7YHI4 · Vitaly Gariev · Unsplash License (δωρεάν εμπορική χρήση, χωρίς attribution) · κεντρικό crop 3:2 · προστέθηκε 2026-07-23
